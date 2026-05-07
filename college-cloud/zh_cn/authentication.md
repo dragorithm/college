@@ -20,7 +20,7 @@
 **你拥有什么 (Something you have)**:
 
 - 定义：用户持有的物理设备或数字凭证。
-- 示例：硬件安全密钥 (FIDO2/Canokeys)、智能卡、手机上的认证器 App。
+- 示例：硬件安全密钥 (FIDO2/Canokeys)、智能卡、安全密钥上的 TOTP。
 - 注意：SMS 短信验证码因易受拦截，现代标准中不再视为高可靠性的“拥有物”因子。
 
 **你是什么 (Something you are / Inherence)**:

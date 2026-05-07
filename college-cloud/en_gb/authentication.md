@@ -20,7 +20,7 @@ Identity authentication is the process of verifying a user’s identity, primari
 **Something you have**:
 
 - Definition: Physical devices or digital credentials possessed by the user.
-- Examples: Hardware security keys (FIDO2/Canokeys), smart cards, authenticator apps on mobile phones.
+- Examples: Hardware security keys (FIDO2/Canokeys), smart cards, TOTP on security keys.
 - Note: SMS verification codes are no longer considered highly reliable "possession" factors due to susceptibility to interception.
 
 **Something you are / Inherence**:
