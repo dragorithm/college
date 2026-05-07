@@ -20,7 +20,7 @@
 **你拥有什么 (Something you have)**:
 
 - 定义：用户持有的物理设备或数字凭证。
-- 示例：硬件安全密钥 (FIDO2/YubiKey)、智能卡、手机上的认证器 App。
+- 示例：硬件安全密钥 (FIDO2/Canokeys)、智能卡、手机上的认证器 App。
 - 注意：SMS 短信验证码因易受拦截，现代标准中不再视为高可靠性的“拥有物”因子。
 
 **你是什么 (Something you are / Inherence)**:
@@ -51,8 +51,8 @@
 
 - **定义**：用户只需登录一次，即可访问多个相互信任的应用系统，无需重复输入凭证。
 - **核心角色**：
-  - **身份提供者 (IdP)**：负责验证用户身份并颁发安全令牌 (如：Okta, Azure AD, 本实验中的 Cloudflare Self-Federation)。
-  - **服务提供者 (SP)**：提供具体资源或服务的网站/应用 (如：Cloudflare Dashboard, Slack, Salesforce)。
+  - **身份提供者 (IdP)**：负责验证用户身份并颁发安全令牌 (如：Keycloak, Authentik, Cloudflare Zero Trust)。
+  - **服务提供者 (SP)**：提供具体资源或服务的网站/应用 (如：Cloudflare Dashboard, Gitea, Vaultwarden)。
 - **优势**：
   - 提升用户体验。
   - 集中管理权限。

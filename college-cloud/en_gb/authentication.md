@@ -20,7 +20,7 @@ Identity authentication is the process of verifying a user’s identity, primari
 **Something you have**:
 
 - Definition: Physical devices or digital credentials possessed by the user.
-- Examples: Hardware security keys (FIDO2/YubiKey), smart cards, authenticator apps on mobile phones.
+- Examples: Hardware security keys (FIDO2/Canokeys), smart cards, authenticator apps on mobile phones.
 - Note: SMS verification codes are no longer considered highly reliable "possession" factors due to susceptibility to interception.
 
 **Something you are / Inherence**:
@@ -51,8 +51,8 @@ Identity authentication is the process of verifying a user’s identity, primari
 
 - **Definition**: Users log in once and gain access to multiple trusted application systems without re-entering credentials.
 - **Core Roles**:
-  - **Identity Provider (IdP)**: Verifies user identity and issues security tokens (e.g., Okta, Azure AD, Cloudflare Self-Federation in this experiment).
-  - **Service Provider (SP)**: Provides specific resources or services (e.g., Cloudflare Dashboard, Slack, Salesforce).
+  - **Identity Provider (IdP)**: Verifies user identity and issues security tokens (e.g., Keycloak, Authentik, Cloudflare Zero Trust).
+  - **Service Provider (SP)**: Provides specific resources or services (e.g., Cloudflare Dashboard, Gitea, Vaultwarden).
 - **Advantages**:
   - Enhances user experience.
   - Centralizes permission management.
