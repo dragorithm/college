@@ -1,4 +1,6 @@
+Authentik
 autoreplace
+Canokeys
 chksum
 contrib
 deadman
@@ -7,6 +9,7 @@ dpkg
 edon
 edonr
 gdisk
+Gitea
 illumos
 Merkle
 mmap
@@ -23,10 +26,14 @@ rootfs
 sanoid
 Siden
 smartctl
+taobao
+TOTP
 tulnp
 uberblock
 uberblocks
+ungoogled
 usermod
+Vaultwarden
 vdev
 vdevs
 vdisk
