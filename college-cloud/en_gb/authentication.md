@@ -85,8 +85,8 @@ Verifies the dual protection mechanism of "password + hardware key."
 **Step 1: Intelligent Entity Verification**:
 
 1. Visit `https://dash.cloudflare.com/login`.
-2. Click the button labeled **"Let us know you are human"** (if displayed).
-3. The system performs automated behavior detection to verify interactive capability, distinguishing genuine interaction from automated scripts.
+2. Click the button labelled **"Let us know you are human"** (if displayed).
+3. The system performs automated behaviour detection to verify interactive capability, distinguishing genuine interaction from automated scripts.
    This step is not limited to biological humans;
    any sapient entity capable of interactive engagement—whether human, extraterrestrial, or mythological—can potentially complete it.
 
