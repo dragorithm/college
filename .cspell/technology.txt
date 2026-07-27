@@ -2,6 +2,7 @@ Authentik
 autoreplace
 Canokeys
 chksum
+choco
 contrib
 deadman
 dedup
@@ -11,6 +12,7 @@ edonr
 gdisk
 Gitea
 illumos
+lapce
 Merkle
 mmap
 MOUNTPOINTS
@@ -19,6 +21,7 @@ nvlist
 nvme
 oneline
 openzfs
+pacman
 poolname
 proc
 raidz
@@ -26,6 +29,7 @@ rootfs
 sanoid
 Siden
 smartctl
+swupd
 taobao
 TOTP
 tulnp
@@ -37,6 +41,7 @@ Vaultwarden
 vdev
 vdevs
 vdisk
+xbps
 xfsprogs
 zcat
 zfstools
