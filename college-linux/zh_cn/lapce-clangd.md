@@ -158,7 +158,7 @@ const CLANGD_VERSION: &str = "20.1.0";
 ```
 
 优先检查 volt.serverPath, 如果存在且非空则直接使用并忽略 volt.clangdVersion;
-    否则回退检查 volt.clangdVersion, 如果存在且非空则使用它, 否则使用缺省版本
+否则回退检查 volt.clangdVersion, 如果存在且非空则使用它, 否则使用缺省版本
 
 ```rs
   if let Some(volt) = volt
@@ -216,3 +216,13 @@ const CLANGD_VERSION: &str = "20.1.0";
 根据代码可得以下流程图 (border-width = 10)
 
 ![flow](./lapce-clangd/03-01.svg)
+
+```mermaid
+graph LR
+    A[检查 volt 配置] --> B{serverPath 存在且非空?}
+    B -->|TRUE| C[直接运行本地 clangd]
+    B -->|FALSE| D[进入下载流程]
+    D --> E{clangdVersion 存在且非空?}
+    E -->|TRUE| F[下载指定版本 clangd]
+    E -->|FALSE| G[下载 clangd 20.1.0]
+```

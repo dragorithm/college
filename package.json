@@ -3,9 +3,12 @@
     "private": true,
     "license": "CC-BY-SA-4.0",
     "scripts": {
-        "spellcheck": "cspell --no-progress"
+        "spellcheck": "cspell --no-progress",
+        "format": "prettier --write \"**/*.{md,json,yaml,yml}\"",
+        "format:check": "prettier --check \"**/*.{md,json,yaml,yml}\""
     },
     "devDependencies": {
-        "cspell": "^10.7.0"
+        "cspell": "^10.7.0",
+        "prettier": "^3.10.2"
     }
 }

@@ -1,7 +1,7 @@
 # Editor
 
 When Git requires you to edit a file, for example with `git commit --amend`, it will open an editor.
-    However, this editor is not always the one you are accustomed to.
+However, this editor is not always the one you are accustomed to.
 
 Git supports changing the editor via **environment variable**s or **Git configuration**.
 
@@ -33,7 +33,7 @@ Examples:
 ### Non‑Blocking
 
 Some modern editors(such as VS Code) are non-blocking by default.
-    Git will continue execution immediately after opening the editor.
+Git will continue execution immediately after opening the editor.
 
 Therefore, you need to add the `--wait` parameter so that Git waits until the editor is closed before continuing:
 

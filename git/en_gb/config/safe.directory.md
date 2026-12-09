@@ -2,7 +2,7 @@
 
 Starting from Git **2.35**, a new mechanism called `safe.directory` was introduced to prevent Git operations from being executed inside untrusted repositories(see [CVE-2022-24765]).
 
-[CVE-2022-24765]:https://nvd.nist.gov/vuln/detail/cve-2022-24765
+[CVE-2022-24765]: https://nvd.nist.gov/vuln/detail/cve-2022-24765
 
 Git may report the following error when it detects a potentially unsafe repository:
 

@@ -2,7 +2,7 @@
 
 从 Git **2.35** 版本开始，引入了一种名为 `safe.directory` 的新机制，用于防止在不受信任的仓库中执行 Git 操作（参见 [CVE-2022-24765]）。
 
-[CVE-2022-24765]:https://nvd.nist.gov/vuln/detail/cve-2022-24765
+[CVE-2022-24765]: https://nvd.nist.gov/vuln/detail/cve-2022-24765
 
 当 Git 检测到潜在不安全的仓库时，可能会报告以下错误：
 

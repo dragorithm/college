@@ -28,10 +28,10 @@ Identity authentication is the process of verifying a user’s identity, primari
 - Definition: Unique biometric traits or non-replicable mathematical capabilities of the user.
 - Biometric traits: Fingerprints, facial recognition, iris scans.
 - Mathematical capabilities (modern extensions):
-  - Ability to perform digital signatures using private keys.
-  - Ability to complete zero-knowledge proofs.
-  - Device-bound non-exportable keys (e.g., WebAuthn).
-  - These capabilities, being non-replicable and non-transferable, also qualify as "inherent factors."
+    - Ability to perform digital signatures using private keys.
+    - Ability to complete zero-knowledge proofs.
+    - Device-bound non-exportable keys (e.g., WebAuthn).
+    - These capabilities, being non-replicable and non-transferable, also qualify as "inherent factors."
 
 **Notes**:
 
@@ -51,20 +51,20 @@ Identity authentication is the process of verifying a user’s identity, primari
 
 - **Definition**: Users log in once and gain access to multiple trusted application systems without re-entering credentials.
 - **Core Roles**:
-  - **Identity Provider (IdP)**: Verifies user identity and issues security tokens (e.g., Keycloak, Authentik, Cloudflare Zero Trust).
-  - **Service Provider (SP)**: Provides specific resources or services (e.g., Cloudflare Dashboard, Gitea, Vaultwarden).
+    - **Identity Provider (IdP)**: Verifies user identity and issues security tokens (e.g., Keycloak, Authentik, Cloudflare Zero Trust).
+    - **Service Provider (SP)**: Provides specific resources or services (e.g., Cloudflare Dashboard, Gitea, Vaultwarden).
 - **Advantages**:
-  - Enhances user experience.
-  - Centralizes permission management.
+    - Enhances user experience.
+    - Centralizes permission management.
 
 ## 6.3 Teaching Practice Overview
 
 This experiment was originally intended to analyze multi-factor authentication and single sign-on mechanisms based on the taobao platform.
-    However, during the actual operation, the authentication process could not be fully completed due to the lack of a usable SMS reception device,
-    and the alternative solution (SMS receiving services) triggered the platform’s risk control mechanisms.
+However, during the actual operation, the authentication process could not be fully completed due to the lack of a usable SMS reception device,
+and the alternative solution (SMS receiving services) triggered the platform’s risk control mechanisms.
 
 For critical website systems, MFA is employed to strengthen access control, while SSO is used to enable cross-system resource authorization.
-    This experiment uses Cloudflare as an example to simulate MFA login and self-federated SSO processes.
+This experiment uses Cloudflare as an example to simulate MFA login and self-federated SSO processes.
 
 **Experimental Environment Requirements**:
 
@@ -77,8 +77,8 @@ For critical website systems, MFA is employed to strengthen access control, whil
 ### 6.4.1 Principle
 
 Verifies the dual protection mechanism of "password + hardware key."
-    Hardware keys employ public-key cryptography and a challenge-response mechanism.
-    These features help prevent phishing attacks and ensure that the login is performed by someone in possession of the physical device.
+Hardware keys employ public-key cryptography and a challenge-response mechanism.
+These features help prevent phishing attacks and ensure that the login is performed by someone in possession of the physical device.
 
 ### 6.4.2 Steps
 

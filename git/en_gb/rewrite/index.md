@@ -19,8 +19,8 @@ git push --force-with-lease
 ```
 
 **Caution**: Forcing a push can be problematic.
-    If another developer has pushed new commits which you are overwriting history without pulling first,
-    your force push may overwrite the more recent history on the remote branch.
+If another developer has pushed new commits which you are overwriting history without pulling first,
+your force push may overwrite the more recent history on the remote branch.
 
 ## Contents
 

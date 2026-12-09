@@ -188,6 +188,9 @@ importers:
       cspell:
         specifier: ^10.7.0
         version: 10.7.0
+      prettier:
+        specifier: ^3.10.2
+        version: 3.10.2
 
 packages:
 
@@ -548,6 +551,11 @@ packages:
   picomatch@4.0.7:
     resolution: {integrity: sha512-qcJu88Q2IWqJsDD529JKMdwGm/dvInW4HvQnRwiH9JtihJvzGOscDtHE3x1pBKeUOTysQ8kVmLnJ2kJu7yhcGA==}
     engines: {node: '>=12'}
+
+  prettier@3.10.2:
+    resolution: {integrity: sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==}
+    engines: {node: '>=14'}
+    hasBin: true
 
   resolve-from@5.0.0:
     resolution: {integrity: sha512-qYg9KP24dD5qka9J47d0aVky0N+b4fTU89LN9iDnjB5waksiC49rvMB0PrUJQGoTmH50XPiqOvAjDfaijGxYZw==}
@@ -948,6 +956,8 @@ snapshots:
   is-safe-filename@0.1.1: {}
 
   picomatch@4.0.7: {}
+
+  prettier@3.10.2: {}
 
   resolve-from@5.0.0: {}
 

@@ -627,34 +627,34 @@ The root filesystem resides in the encrypted ZFS pool, requiring a password at b
 ### Instruction Set Optimization
 
 Achieved deep CPU instruction set optimization.
-    By setting `ARCH='v4'` and using the `linux-cachyos-hardened-zfs` kernel, the system enables full AVX‑512 instruction set support on the Intel Core i5‑1135G7, improving performance for compute‑intensive tasks.
+By setting `ARCH='v4'` and using the `linux-cachyos-hardened-zfs` kernel, the system enables full AVX‑512 instruction set support on the Intel Core i5‑1135G7, improving performance for compute‑intensive tasks.
 
 ### ZFS Root Boot Support
 
 Built a bootable ZFSBootMenu environment.
-    Successfully configured the EFI system partition, deployed the ZFSBootMenu bootloader, supporting multi‑kernel/snapshot boot, encryption unlock prompt, system log output, and other advanced features.
+Successfully configured the EFI system partition, deployed the ZFSBootMenu bootloader, supporting multi‑kernel/snapshot boot, encryption unlock prompt, system log output, and other advanced features.
 
 ### Remote Login
 
 System supports remote management and maintenance.
-    Enabled SSH service with root login, configured NetworkManager, ensuring the system can be accessed via network immediately after installation for subsequent operations and debugging.
+Enabled SSH service with root login, configured NetworkManager, ensuring the system can be accessed via network immediately after installation for subsequent operations and debugging.
 
 ## Training Reflections
 
 ### ZFS Advantages but High Complexity
 
 ZFS features such as native encryption, snapshots, compression, and self‑healing greatly enhance system robustness and flexibility.
-    However, initialization, mounting, and boot configuration require strict adherence to sequence; even minor mistakes can prevent booting.
+However, initialization, mounting, and boot configuration require strict adherence to sequence; even minor mistakes can prevent booting.
 
 ### Mirror and Download Tool Optimization Greatly Improves Efficiency
 
 Under identical network conditions, using aria2 to download package databases and packages is about 15× faster than pacman.
-    In practice, installation time was reduced from 20 minutes to about 1 minute 20 seconds, showing clear advantages in large‑scale deployments.
+In practice, installation time was reduced from 20 minutes to about 1 minute 20 seconds, showing clear advantages in large‑scale deployments.
 
 ### Balancing Security and Performance
 
 Full‑disk encryption ensures data security but requires manual password entry at each boot.
-    Disabling `atime`, enabling `autotrim`, and applying compression strategies improve SSD performance, but must be tuned according to workload.
+Disabling `atime`, enabling `autotrim`, and applying compression strategies improve SSD performance, but must be tuned according to workload.
 
 ### High Reproduction Difficulty
 

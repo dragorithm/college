@@ -44,6 +44,8 @@ apt install zabbix-server-mysql zabbix-frontend-php zabbix-nginx-conf zabbix-sql
 
 ```bash
 mariadb
+```
+
 ```sql
 create database zabbix character set utf8mb4 collate utf8mb4_bin;
 create user zabbix@localhost identified by 'password';

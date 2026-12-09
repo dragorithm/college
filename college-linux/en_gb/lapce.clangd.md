@@ -158,7 +158,7 @@ const CLANGD_VERSION: &str = "20.1.0";
 ```
 
 It first checks `volt.serverPath`; if it exists and is non-empty, it uses it directly and ignores `volt.clangdVersion`;
-    otherwise, it falls back to checking `volt.clangdVersion`; if that exists and is non-empty, it uses it; otherwise, it uses the default version.
+otherwise, it falls back to checking `volt.clangdVersion`; if that exists and is non-empty, it uses it; otherwise, it uses the default version.
 
 ```rs
   if let Some(volt) = volt

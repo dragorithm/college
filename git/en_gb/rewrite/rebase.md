@@ -3,7 +3,7 @@
 [index](./index.md)
 
 A simple `git commit --amend` can only modify the most recent commit.
-    If you want to change other commits, `git rebase` is the recommended approach.
+If you want to change other commits, `git rebase` is the recommended approach.
 
 ## Rebase HEAD
 
@@ -35,7 +35,7 @@ c066c0e [feat.up](notes): make user configuration more comprehensive and remove 
 - To change `3dcbfba`: `git rebase -i HEAD~4`
 - ...
 
-*Note*: To change the first commit(`cb26643`), you don't need rebase; simply use [amend].
+_Note_: To change the first commit(`cb26643`), you don't need rebase; simply use [amend].
 
 ### Example
 
@@ -84,7 +84,7 @@ pick cb26643 # [feat.add](notes): add new note on Git editor
 ```
 
 Ignore the lines starting with `#`.
-    Focus on the `pick` lines, and change `bb1205c` from `pick` to `edit`:
+Focus on the `pick` lines, and change `bb1205c` from `pick` to `edit`:
 
 ```txt
 edit bb1205c # [feat.del](notes): remove duplicate notes
@@ -98,7 +98,7 @@ git commit --amend
 ```
 
 After editing, the commit remains at `HEAD`.
-    Use the following command to continue:
+Use the following command to continue:
 
 ```bash
 git rebase --continue
@@ -132,11 +132,11 @@ c066c0e [feat.up](notes): make user configuration more comprehensive and remove 
 - To change `3dcbfba`: `git rebase -i 3dcbfba^`
 - ...
 
-*Note*: To change the first commit, simply use [amend].
-    On Windows CMD, `^` is interpreted, so you need to escape it: `git rebase -i cb26643^^`
+_Note_: To change the first commit, simply use [amend].
+On Windows CMD, `^` is interpreted, so you need to escape it: `git rebase -i cb26643^^`
 
 This differ slightly from `rebase HEAD`, but the other steps are the same.
-    The main advantage: **no need to count commits manually**.
+The main advantage: **no need to count commits manually**.
 
 ## Edit Todo
 
@@ -151,8 +151,8 @@ Example: you accidentally wrote `editor` instead of `edit`.
 ## Reword
 
 Instead of changing `pick` to `edit`, you can change it to `reword`.
-    After saving and closing, Git will automatically reopen the editor for you to edit the commit message.
-    Once done, the process end - no need for `amend` or `continue`.
-    This method is best suited for purely changing the **commit message.**
+After saving and closing, Git will automatically reopen the editor for you to edit the commit message.
+Once done, the process end - no need for `amend` or `continue`.
+This method is best suited for purely changing the **commit message.**
 
-[amend]:./amend.md
+[amend]: ./amend.md

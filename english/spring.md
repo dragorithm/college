@@ -83,9 +83,9 @@ belongs to this realm of living waters.
 
 Primordial waters appear in many early cultures:
 
-- Egyptian — Nun  
-- Mesopotamian — Apsu & Tiamat  
-- Indian — Sarasvati  
+- Egyptian — Nun
+- Mesopotamian — Apsu & Tiamat
+- Indian — Sarasvati
 - Early Chinese cosmology — Undifferentiated Waters
 
 ## For Myself

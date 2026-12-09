@@ -11,7 +11,7 @@ This command is commonly used to:
 - Modify the commit message
 - Include files that were missed during `git add`
 
-*Note*: Before running this command, you must confirm the contents of the **staging area** to avoid accidentally committing files that should not have been added.
+_Note_: Before running this command, you must confirm the contents of the **staging area** to avoid accidentally committing files that should not have been added.
 
 ## Example
 
@@ -45,8 +45,8 @@ The editor will open a similar interface:
 ```
 
 Most of the lines starting with `#` can be ignored.
-    Focus on the lines without `#`, as there are the **commit message**.
-    For example, you can change it to:
+Focus on the lines without `#`, as there are the **commit message**.
+For example, you can change it to:
 
 ```txt
 [feat.del](notes): remove duplicate notes with vscode

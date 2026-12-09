@@ -3,7 +3,7 @@
 [index](./index.md)
 
 简单的 `git commit --amend` 只能修改最近的提交。
-    如果你想修改其他提交，建议使用 `git rebase`。
+如果你想修改其他提交，建议使用 `git rebase`。
 
 ## rebase HEAD
 
@@ -35,7 +35,7 @@ c066c0e [feat.up](notes): make user configuration more comprehensive and remove 
 - 要更改`3dcbfba`: `git rebase -i HEAD~4`
 - ...
 
-*注意*：要修改第一个提交（`cb26643`），无需使用 rebase；只需使用 [amend]。
+_注意_：要修改第一个提交（`cb26643`），无需使用 rebase；只需使用 [amend]。
 
 ### 示例
 
@@ -84,7 +84,7 @@ pick cb26643 # [feat.add](notes): add new note on Git editor
 ```
 
 忽略以 `#` 开头的行。
-    关注 `pick` 行，并将 `bb1205c` 中的 `pick` 改为 `edit`：
+关注 `pick` 行，并将 `bb1205c` 中的 `pick` 改为 `edit`：
 
 ```txt
 edit bb1205c # [feat.del](notes): remove duplicate notes
@@ -98,7 +98,7 @@ git commit --amend
 ```
 
 编辑完成后，提交仍保留在 `HEAD`。
-    使用以下命令继续：
+使用以下命令继续：
 
 ```bash
 git rebase --continue
@@ -132,11 +132,11 @@ c066c0e [feat.up](notes): make user configuration more comprehensive and remove 
 - 要更改`3dcbfba`: `git rebase -i 3dcbfba^`
 - ...
 
-*注意*：若要修改第一个提交，只需使用 [amend]。
-    在 Windows 命令提示符中，`^` 会被解释，因此需要进行转义：`git rebase -i cb26643^^`
+_注意_：若要修改第一个提交，只需使用 [amend]。
+在 Windows 命令提示符中，`^` 会被解释，因此需要进行转义：`git rebase -i cb26643^^`
 
 这与 `rebase HEAD` 略有不同，但其余步骤相同。
-    主要优势：**无需手动计数提交**。
+主要优势：**无需手动计数提交**。
 
 ## 编辑 Todo
 
@@ -151,8 +151,8 @@ git rebase --edit-todo
 ## Reword
 
 与其将 `pick` 改为 `edit`，不如改为 `reword`。
-    保存并关闭后，Git 会自动重新打开编辑器供你编辑提交信息。
-    完成后，流程即告结束——无需执行 `amend` 或 `continue`。
-    此方法最适合纯粹修改 **提交信息**。
+保存并关闭后，Git 会自动重新打开编辑器供你编辑提交信息。
+完成后，流程即告结束——无需执行 `amend` 或 `continue`。
+此方法最适合纯粹修改 **提交信息**。
 
-[amend]:./amend.md
+[amend]: ./amend.md

@@ -1,7 +1,7 @@
 # Git Configuration
 
 Git configuration defines user preferences when working with Git, including username, email address, editor, and more.
-    By adjusting three options, users can tailor Git to better fit their workflow, improving efficiency and consistency in version control.
+By adjusting three options, users can tailor Git to better fit their workflow, improving efficiency and consistency in version control.
 
 Git configurations is divided into three levels:
 
@@ -15,14 +15,14 @@ The priority of Git configuration, from highest to lowest, is:
 2. User level
 3. System level
 
-*Note*: Regardless of the level, changes to Git configuration are not synchronised to remote repositories.
+_Note_: Regardless of the level, changes to Git configuration are not synchronised to remote repositories.
 
 Git configuration can be modified in two ways:
 
 - Command line(recommended)
 - Configuration files
 
-*Note*: Modifying system-level configuration may require administrator privileges.
+_Note_: Modifying system-level configuration may require administrator privileges.
 
 ## Write Operations via Command Line
 
@@ -65,7 +65,7 @@ git config --show-origin --list
 ```
 
 `--show-origin`displays which configuration file each entry comes from.
-    It is optional but recommended for more informative output.
+It is optional but recommended for more informative output.
 
 ### Query a Specific Configuration Item
 
@@ -86,7 +86,7 @@ This outputs system-level, user-level, and repository-level definitions in order
 ## Deleting Configuration via Command Line
 
 Sometimes you may enter incorrect configuration or want to remove unused entries.
-    In such cases, you can delete configuration items via command line.
+In such cases, you can delete configuration items via command line.
 
 ### Basic Syntax
 
@@ -127,7 +127,7 @@ git config --global --unset-all safe.directory
 ## Configuration Files
 
 Changes made via command lien ultimately modify configuration files.
-    These files are plain text in **INI** format and can also be edited manually.
+These files are plain text in **INI** format and can also be edited manually.
 
 ### Basic Format
 
