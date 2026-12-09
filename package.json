@@ -1,0 +1,11 @@
+{
+    "name": "college",
+    "private": true,
+    "license": "CC-BY-SA-4.0",
+    "scripts": {
+        "spellcheck": "cspell --no-progress"
+    },
+    "devDependencies": {
+        "cspell": "^10.7.0"
+    }
+}

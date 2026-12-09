@@ -1,0 +1,26 @@
+{
+    "version": "0.2",
+    "language": "en-GB",
+    "files": [
+        "**/*.md"
+    ],
+    "ignorePaths": [
+        ".git/**",
+        "key/**",
+        "node_modules/**"
+    ],
+    "dictionaryDefinitions": [
+        {
+            "name": "technology",
+            "path": "./.cspell/technology.txt"
+        },
+        {
+            "name": "ensure",
+            "path": "./.cspell/ensure.txt"
+        }
+    ],
+    "dictionaries": [
+        "technology",
+        "ensure"
+    ]
+}
