@@ -1,1 +1,7 @@
+# Normalize line endings to LF for consistent style across platforms.
 * text=auto eol=lf
+
+# Treat binary assets as binary to avoid large, unreadable diffs.
+*.svg -diff
+*.png -diff
+*.drawio -diff
